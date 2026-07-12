@@ -23,9 +23,15 @@ Server Operators with the `minecraft.command.selector` permission (as well as Co
 
 The command can also be used in command blocks and datapacks.
 
+
 **Permissions:**
 
 `tphome.home` - Allow user to run command when restricted.
+
+
+**Discord**
+
+If you need help or have comments, please [join my Discord Server](https://discord.gg/ygeqHQyryQ).
 
 
 **Data Collected**

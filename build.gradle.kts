@@ -1,23 +1,23 @@
 plugins {
     id("java")
-    id("xyz.jpenilla.run-paper") version "2.3.1"
-    id("com.gradleup.shadow") version "8.3.9"
+    id("xyz.jpenilla.run-paper") version "3.0.2"
+    id("com.gradleup.shadow") version "9.5.1"
 }
 
 group = "io.github.brothanb"
-version = "1.3"
+version = "1.4"
 
-var mcversion = "1.21.10"
+var mcversion = "26.1.2"
 
 repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
-    maven("https://repo.bstats.org/content/repositories/releases/" )
+    // maven("https://repo.bstats.org/content/repositories/releases/" )
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:1.21.10-R0.1-SNAPSHOT")
-    implementation("org.bstats:bstats-bukkit:3.1.0")
+    compileOnly("io.papermc.paper:paper-api:26.1.2.build.+")
+    implementation("org.bstats:bstats-bukkit:3.2.1")
 }
 
 
@@ -60,5 +60,5 @@ tasks {
 }
 
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+    toolchain.languageVersion.set(JavaLanguageVersion.of(25))
 }
